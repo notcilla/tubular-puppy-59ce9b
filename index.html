@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kimberly Nichole | Entrepreneur & Strategist</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --cream: #F9F7F2;
+            --charcoal: #2D2D2D;
+            --deep-wine: #5D2A2C;
+            --muted-rose: #A67C7D;
+            --soft-gold: #C5A059;
+            --white: #FFFFFF;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--cream);
+            color: var(--charcoal);
+            line-height: 1.6;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 400;
+            color: var(--deep-wine);
+        }
+
+        /* --- Navigation --- */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 2rem 5%;
+            background: var(--cream);
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--charcoal);
+            margin: 0 1.5rem;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--muted-rose);
+        }
+
+        .btn-touch {
+            background: var(--deep-wine);
+            color: var(--white) !important;
+            padding: 0.8rem 1.5rem;
+            border-radius: 4px;
+        }
+
+        /* --- Hero Section --- */
+        .hero {
+            display: flex;
+            align-items: center;
+            padding: 4rem 5%;
+            min-height: 80vh;
+        }
+
+        .hero-image {
+            flex: 1;
+            padding-right: 5%;
+        }
+
+        .hero-image img {
+            width: 100%;
+            max-width: 500px;
+            filter: grayscale(10%) contrast(105%);
+        }
+
+        .hero-content {
+            flex: 1;
+        }
+
+        .hero-content h1 {
+            font-size: 4.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .hero-content .subtitle {
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            font-weight: 600;
+            font-size: 0.8rem;
+            margin-bottom: 1.5rem;
+            color: var(--charcoal);
+        }
+
+        .hero-content p {
+            font-size: 1.1rem;
+            max-width: 500px;
+            margin-bottom: 2.5rem;
+        }
+
+        .btn-group {
+            display: flex;
+            gap: 1.5rem;
+        }
+
+        .btn {
+            padding: 1rem 2rem;
+            text-decoration: none;
+            font-size: 0.9rem;
+            transition: 0.3s;
+        }
+
+        .btn-primary {
+            background: var(--deep-wine);
+            color: var(--white);
+        }
+
+        .btn-secondary {
+            border: 1px solid var(--muted-rose);
+            color: var(--deep-wine);
+        }
+
+        /* --- Section Styling --- */
+        section {
+            padding: 6rem 5%;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        .section-header h2 {
+            font-size: 3rem;
+            position: relative;
+            display: inline-block;
+        }
+
+        .section-header h2::after {
+            content: "";
+            display: block;
+            width: 100%;
+            height: 1px;
+            background: var(--muted-rose);
+            margin-top: 10px;
+        }
+
+        /* --- Ventures Grid --- */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2.5rem;
+        }
+
+        .card {
+            background: var(--white);
+            padding: 2rem;
+            border-bottom: 3px solid transparent;
+            transition: 0.4s;
+            text-align: left;
+        }
+
+        .card:hover {
+            border-bottom: 3px solid var(--soft-gold);
+            transform: translateY(-5px);
+        }
+
+        .card h3 {
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+        }
+
+        .card p {
+            font-size: 0.95rem;
+            margin-bottom: 1.5rem;
+            color: #666;
+        }
+
+        .card-link {
+            text-decoration: none;
+            color: var(--deep-wine);
+            font-weight: 600;
+            font-size: 0.8rem;
+            text-transform: uppercase;
+        }
+
+        /* --- Footer --- */
+        footer {
+            background: var(--charcoal);
+            color: var(--white);
+            padding: 4rem 5%;
+            text-align: center;
+        }
+
+        footer nav a {
+            color: var(--white);
+            background: transparent;
+        }
+
+        .newsletter {
+            max-width: 600px;
+            margin: 0 auto 3rem;
+        }
+
+        .newsletter input {
+            padding: 1rem;
+            width: 70%;
+            border: none;
+            outline: none;
+        }
+
+        .newsletter button {
+            padding: 1rem 2rem;
+            background: var(--deep-wine);
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        @media (max-width: 768px) {
+            .hero { flex-direction: column; text-align: center; }
+            .hero-image { padding-right: 0; margin-bottom: 2rem; }
+            .hero-content h1 { font-size: 3rem; }
+            .nav-links { display: none; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">KN Kimberly Nichole</div>
+        <div class="nav-links">
+            <a href="#about">About</a>
+            <a href="#ventures">Ventures</a>
+            <a href="#insights">Insights</a>
+            <a href="#resources">Resources</a>
+            <a href="#" class="btn-touch">Get in Touch</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=800" alt="Kimberly Nichole">
+        </div>
+        <div class="hero-content">
+            <div class="subtitle">Entrepreneur • Strategist • Founder</div>
+            <h1>Kimberly Nichole</h1>
+            <p>Building ventures, sharing lessons, and helping others think bigger about what’s possible.</p>
+            <div class="btn-group">
+                <a href="#ventures" class="btn btn-primary">Explore My Ventures</a>
+                <a href="#insights" class="btn btn-secondary">Read Insights</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="ventures">
+        <div class="section-header">
+            <h2>Ventures</h2>
+            <p>Explore my current and upcoming ventures designed to drive innovation.</p>
+        </div>
+        <div class="grid">
+            <div class="card">
+                <h3>Apex Peptides</h3>
+                <p>A research-focused peptide company advancing innovation in wellness and science.</p>
+                <a href="#" class="card-link">Explore Apex &rarr;</a>
+            </div>
+            <div class="card">
+                <h3>Future Ventures</h3>
+                <p>Projects currently in development focusing on strategic innovation and scalability.</p>
+                <a href="#" class="card-link">Learn More &rarr;</a>
+            </div>
+            <div class="card">
+                <h3>Resources</h3>
+                <p>Guides and tools for entrepreneurs looking to build meaningful, lasting brands.</p>
+                <a href="#" class="card-link">See Resources &rarr;</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="insights" style="background-color: #fff;">
+        <div class="section-header">
+            <h2>Insights</h2>
+            <p>Latest thoughts on entrepreneurship, resilience, and building success.</p>
+        </div>
+        <div class="grid">
+            <div class="card">
+                <h3>Mindset Shifts</h3>
+                <p>The internal changes required to lead with authority and intentionality.</p>
+                <a href="#" class="card-link">Read More</a>
+            </div>
+            <div class="card">
+                <h3>Manifestation vs. Execution</h3>
+                <p>Bridging the gap between a high-level vision and daily operational reality.</p>
+                <a href="#" class="card-link">Read More</a>
+            </div>
+            <div class="card">
+                <h3>Lessons from Building</h3>
+                <p>What I've learned from navigating setbacks and starting multiple businesses.</p>
+                <a href="#" class="card-link">Read More</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="newsletter">
+            <h3>Ideas Worth Building On</h3>
+            <p style="margin-bottom: 1.5rem;">Monthly insights on entrepreneurship and resilience.</p>
+            <input type="email" placeholder="Email Address">
+            <button>Join</button>
+        </div>
+        <div class="logo" style="color: white; margin-bottom: 2rem;">Kimberly Nichole</div>
+        <p>&copy; 2026 Kimberly Nichole Official. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
